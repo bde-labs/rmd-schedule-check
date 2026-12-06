@@ -1,0 +1,18 @@
+{"accounts":[
+{"id":"ira-1","kind":"ira","owner_birth_date":"1953-05-10","beneficiary":{"type":"none"},"years":[
+  {"year":2026,"prior_year_end_balance":"500000","year_end_balance":"520000","distributions":[],"stated_rmd":"18867.92","stated_divisor":"26.5","stated_table":"uniform"},
+  {"year":2027,"prior_year_end_balance":"520000","year_end_balance":"530000","distributions":[{"date":"2027-02-15","amount":"18867.92"},{"date":"2027-12-01","amount":"20392.16"}],"stated_rmd":"20392.16","stated_divisor":"25.5","stated_table":"uniform"},
+  {"year":2028,"prior_year_end_balance":"530000","year_end_balance":"540000","distributions":[{"date":"2028-12-15","amount":"21544.72"}],"stated_rmd":"21544.72","stated_divisor":"24.6","stated_table":"uniform"}
+]},
+{"id":"spouse-1","kind":"ira","owner_birth_date":"1951-03-03","beneficiary":{"type":"spouse","birth_date":"1964-01-01","sole":true},"years":[
+  {"year":2025,"prior_year_end_balance":"780000","year_end_balance":"800000","distributions":[{"date":"2025-12-15","amount":"28158.84"}],"stated_rmd":"28158.84","stated_divisor":"27.7","stated_table":"joint"},
+  {"year":2026,"prior_year_end_balance":"800000","year_end_balance":"810000","distributions":[{"date":"2026-12-15","amount":"29850.75"}],"stated_rmd":"29850.75","stated_divisor":"26.8","stated_table":"joint"}
+]},
+{"id":"heir-1","kind":"ira","owner_birth_date":"1950-03-01","beneficiary":{"type":"non_eligible","birth_date":"1985-08-01","sole":true},"owner_death_date":"2025-06-15","years":[
+  {"year":2025,"prior_year_end_balance":"420000","year_end_balance":"400000","distributions":[{"date":"2025-05-01","amount":"17073.17"}],"stated_rmd":"17073.17","stated_divisor":"24.6","stated_table":"uniform"},
+  {"year":2026,"prior_year_end_balance":"400000","year_end_balance":"380000","distributions":[{"date":"2026-11-30","amount":"8928.57"}],"stated_rmd":"8928.57","stated_divisor":"44.8","stated_table":"single"}
+]},
+{"id":"born-1959","kind":"ira","owner_birth_date":"1959-05-01","beneficiary":{"type":"none"},"assume_1959":73,"years":[
+  {"year":2032,"prior_year_end_balance":"300000","year_end_balance":"310000","distributions":[{"date":"2032-12-10","amount":"11320.75"}],"stated_rmd":"11320.75","stated_divisor":"26.5","stated_table":"uniform"}
+]}
+]}

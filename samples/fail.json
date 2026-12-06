@@ -1,0 +1,28 @@
+{"accounts":[
+{"id":"late-first","kind":"ira","owner_birth_date":"1953-05-10","beneficiary":{"type":"none"},"years":[
+  {"year":2026,"prior_year_end_balance":"500000","year_end_balance":"520000","distributions":[],"stated_rmd":"18867.92","stated_divisor":"26.5","stated_table":"uniform"},
+  {"year":2027,"prior_year_end_balance":"501132.08","year_end_balance":"530000","distributions":[{"date":"2027-02-15","amount":"18867.92"},{"date":"2027-12-01","amount":"20392.16"}],"stated_rmd":"20392.16","stated_divisor":"25.5","stated_table":"uniform"}
+]},
+{"id":"gap-ten","kind":"ira","owner_birth_date":"1951-06-01","beneficiary":{"type":"spouse","birth_date":"1961-06-01","sole":true},"years":[
+  {"year":2026,"prior_year_end_balance":"800000","year_end_balance":"800000","distributions":[{"date":"2026-12-15","amount":"32520.33"}],"stated_rmd":"32520.33","stated_divisor":"24.6","stated_table":"joint"}
+]},
+{"id":"wrong-uniform","kind":"ira","owner_birth_date":"1951-06-01","beneficiary":{"type":"spouse","birth_date":"1964-06-01","sole":true},"years":[
+  {"year":2026,"prior_year_end_balance":"800000","year_end_balance":"800000","distributions":[{"date":"2026-12-15","amount":"32520.33"}],"stated_rmd":"32520.33","stated_divisor":"24.6","stated_table":"uniform"}
+]},
+{"id":"short","kind":"ira","owner_birth_date":"1953-05-10","beneficiary":{"type":"none"},"years":[
+  {"year":2026,"prior_year_end_balance":"500000","year_end_balance":"520000","distributions":[{"date":"2026-12-01","amount":"10000.00"}],"stated_rmd":"18867.92","stated_divisor":"26.5","stated_table":"uniform"}
+]},
+{"id":"heir-idle","kind":"ira","owner_birth_date":"1950-03-01","beneficiary":{"type":"non_eligible","birth_date":"1985-08-01","sole":true},"owner_death_date":"2025-06-15","years":[
+  {"year":2026,"prior_year_end_balance":"400000","year_end_balance":"400000","distributions":[],"stated_rmd":"8928.57","stated_divisor":"44.8","stated_table":"single"},
+  {"year":2035,"prior_year_end_balance":"1000","year_end_balance":"1000","distributions":[],"stated_rmd":"0.00","stated_divisor":"1.0","stated_table":"single"}
+]},
+{"id":"heir-old","kind":"ira","owner_birth_date":"1950-03-01","beneficiary":{"type":"non_eligible","birth_date":"1944-04-01","sole":true},"owner_death_date":"2025-06-15","years":[
+  {"year":2026,"prior_year_end_balance":"200000","year_end_balance":"190000","distributions":[{"date":"2026-12-01","amount":"14492.75"}],"stated_rmd":"20202.02","stated_divisor":"9.9","stated_table":"single"}
+]},
+{"id":"heir-early","kind":"ira","owner_birth_date":"1953-05-10","beneficiary":{"type":"non_eligible","birth_date":"1990-01-01","sole":true},"owner_death_date":"2026-02-01","years":[
+  {"year":2036,"prior_year_end_balance":"5000","year_end_balance":"5000","distributions":[],"stated_rmd":"0.00","stated_divisor":"1.0","stated_table":"single"}
+]},
+{"id":"joint-cell","kind":"ira","owner_birth_date":"1950-08-01","beneficiary":{"type":"spouse","birth_date":"1962-02-01","sole":true},"years":[
+  {"year":2026,"prior_year_end_balance":"700000","year_end_balance":"700000","distributions":[{"date":"2026-12-15","amount":"26923.08"}],"stated_rmd":"26923.08","stated_divisor":"26.0","stated_table":"joint"}
+]}
+]}
